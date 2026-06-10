@@ -1,0 +1,6 @@
+{
+  "name": "Video Player",
+  "description": "A fully functional video player supporting multiple formats and custom playback speed controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
